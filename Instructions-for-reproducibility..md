@@ -12,7 +12,7 @@ This being a research cooperation across several groups, we used a variety of to
 
 We used a DB for some queries that were easier to do in SQL (for a value of 'easy').
 
-Please refer to [https://github.com/tls-evolution/ccr/wiki/Creating-the-DB] for instructions how to create the DB.
+Please refer to [here](https://github.com/tls-evolution/ccr/wiki/Creating-the-DB) for instructions how to create the DB.
 
 #### Passive observations (ICSI)
 
